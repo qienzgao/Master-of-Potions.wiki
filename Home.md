@@ -1,3 +1,3 @@
 Welcome to the Master-of-Potions wiki!
 
-### [Timeline]()
+### [Timeline](https://github.com/qienzgao/Master-of-Potions/wiki/Timeline)
